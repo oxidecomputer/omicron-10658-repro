@@ -6,7 +6,7 @@ discussion there for more information.
 
 ## The reproduction
 
-[`repro-over-replicated.sh`] is a simple reproduction script.
+[`repro-over-replicated.sh`](repro-over-replicated.sh) is a simple reproduction script.
 
 * The script configures a `server.time_until_store_dead` to a very large value,
   effectively infinity, to show that Cockroach's "store dead" analysis is
