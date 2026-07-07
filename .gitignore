@@ -1,0 +1,5 @@
+# Local cluster data and harvested evidence produced by a run.
+crdb-cluster/
+
+# Editor swap files.
+*.swp
